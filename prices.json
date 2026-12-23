@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-23",
-  "generated_at": "2026-12-23T19:44:19+09:00",
+  "generated_at": "2026-12-23T22:57:24+09:00",
   "scrap_ref_prices": {
     "date": "2026-12-23",
     "source": "GOMUL Price(gomulprice.com) 국내 유통 공개 고시가",
@@ -128,60 +128,60 @@
     }
   ],
   "scrap_intl_prices": {
-    "time": "2026-12-23 19:44",
+    "time": "2026-12-23 22:57",
     "source": "LME·런던 현물 자동 수집",
     "note": "",
     "base": [
       {
         "name": "구리",
         "en": "Copper",
-        "bid": 11937.0,
-        "ask": 11939.0,
-        "change": -11.8
+        "bid": 11867.0,
+        "ask": 11869.5,
+        "change": -74.9
       },
       {
         "name": "니켈",
         "en": "Nickel",
-        "bid": 14955.0,
-        "ask": 14965.0,
-        "change": 59.4
+        "bid": 14850.0,
+        "ask": 14860.0,
+        "change": -58.0
       },
       {
         "name": "알루미늄",
         "en": "Aluminum",
-        "bid": 2659.0,
-        "ask": 2660.0,
-        "change": -23.0
+        "bid": 2642.0,
+        "ask": 2642.5,
+        "change": -38.88
       },
       {
         "name": "아연",
         "en": "Zinc",
-        "bid": 3599.5,
-        "ask": 3601.0,
-        "change": 36.3
+        "bid": 3582.0,
+        "ask": 3583.0,
+        "change": 21.2
       },
       {
         "name": "납",
         "en": "Lead",
-        "bid": 1876.0,
-        "ask": 1876.5,
-        "change": 4.1
+        "bid": 1877.0,
+        "ask": 1877.5,
+        "change": 5.2
       }
     ],
     "precious": [
       {
         "name": "금",
         "en": "Gold",
-        "bid": 3608.63,
-        "ask": 3608.83,
-        "change": 9.31
+        "bid": 3583.34,
+        "ask": 3583.54,
+        "change": -15.98
       },
       {
         "name": "은",
         "en": "Silver",
-        "bid": 41.43,
-        "ask": 41.44,
-        "change": -0.12
+        "bid": 40.88,
+        "ask": 40.9,
+        "change": -0.67
       }
     ]
   },
@@ -193,8 +193,8 @@
     },
     {
       "date": "2026-12-23",
-      "copper": 11938.0,
-      "nickel": 14960.0
+      "copper": 11868.25,
+      "nickel": 14855.0
     }
   ],
   "scrap_fx": {
