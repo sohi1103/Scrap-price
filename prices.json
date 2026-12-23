@@ -1,0 +1,219 @@
+{
+  "updated_at": "2026-12-22",
+  "generated_at": "2026-12-22T22:38:29+09:00",
+  "scrap_ref_prices": {
+    "date": "2026-12-22",
+    "source": "GOMUL Price(gomulprice.com) 국내 유통 공개 고시가",
+    "items": [
+      {
+        "key": "copperA",
+        "name": "구리 A동(꽈베기)",
+        "price": 15200,
+        "prev": null
+      },
+      {
+        "key": "copperB",
+        "name": "구리 상동",
+        "price": 14200,
+        "prev": null
+      },
+      {
+        "key": "copperC",
+        "name": "구리 파동",
+        "price": 12700,
+        "prev": null
+      },
+      {
+        "key": "brassA",
+        "name": "신주 절봉",
+        "price": 9100,
+        "prev": null
+      },
+      {
+        "key": "brassB",
+        "name": "신주 주물",
+        "price": 8800,
+        "prev": null
+      },
+      {
+        "key": "brassC",
+        "name": "신주 노베1",
+        "price": 9300,
+        "prev": null
+      },
+      {
+        "key": "st304",
+        "name": "스텐304(A)",
+        "price": 1520,
+        "prev": null
+      },
+      {
+        "key": "st316",
+        "name": "스텐316(A)",
+        "price": 3300,
+        "prev": null
+      },
+      {
+        "key": "aluA",
+        "name": "알루미늄 샤시(A)",
+        "price": 2500,
+        "prev": null
+      },
+      {
+        "key": "zinc",
+        "name": "아연",
+        "price": 2500,
+        "prev": null
+      },
+      {
+        "key": "ironNew",
+        "name": "고철 생철a",
+        "price": 395,
+        "prev": null
+      },
+      {
+        "key": "ironHeavyA",
+        "name": "고철 중량a",
+        "price": 350,
+        "prev": null
+      },
+      {
+        "key": "ironHeavyB",
+        "name": "고철 중량b",
+        "price": 340,
+        "prev": null
+      },
+      {
+        "key": "ironLightA",
+        "name": "고철 경량a",
+        "price": 310,
+        "prev": null
+      }
+    ]
+  },
+  "scrap_ref_history": [
+    {
+      "date": "2026-12-22",
+      "copperA": 15200,
+      "copperB": 14200,
+      "copperC": 12700,
+      "brassA": 9100,
+      "brassB": 8800,
+      "brassC": 9300,
+      "st304": 1520,
+      "st316": 3300,
+      "aluA": 2500,
+      "zinc": 2500,
+      "ironNew": 395,
+      "ironHeavyA": 350,
+      "ironHeavyB": 340,
+      "ironLightA": 310
+    }
+  ],
+  "scrap_intl_prices": {
+    "time": "2026-12-22 21:29",
+    "source": "LME·런던 현물 자동 수집",
+    "note": "",
+    "base": [
+      {
+        "name": "구리",
+        "en": "Copper",
+        "bid": 11785.25,
+        "ask": 11786.35,
+        "change": -55.56
+      },
+      {
+        "name": "니켈",
+        "en": "Nickel",
+        "bid": 14814.18,
+        "ask": 14913.39,
+        "change": -79.15
+      },
+      {
+        "name": "알루미늄",
+        "en": "Aluminum",
+        "bid": 2930.16,
+        "ask": 2944.27,
+        "change": -9.92
+      },
+      {
+        "name": "아연",
+        "en": "Zinc",
+        "bid": 3541.73,
+        "ask": 3541.95,
+        "change": -7.5
+      },
+      {
+        "name": "납",
+        "en": "Lead",
+        "bid": 1854.31,
+        "ask": 1854.53,
+        "change": 1.98
+      }
+    ],
+    "precious": [
+      {
+        "name": "금",
+        "en": "Gold",
+        "bid": 3587.7,
+        "ask": 3589.7,
+        "change": -30.0
+      },
+      {
+        "name": "은",
+        "en": "Silver",
+        "bid": 40.95,
+        "ask": 41.2,
+        "change": -1.0,
+        "changeText": "-1.0"
+      }
+    ]
+  },
+  "scrap_intl_history": [
+    {
+      "date": "2026-12-22",
+      "copper": 11785.8,
+      "nickel": 14863.79
+    }
+  ],
+  "scrap_fx": {
+    "rate": 1339.3,
+    "date": "2026-12-22",
+    "source": "서울 외환시장 15:30 기준가 (연합뉴스·이투데이)"
+  },
+  "scrap_outlook": {
+    "date": "2026-12-22",
+    "text": "구리는 반등과 조정을 오가고, 스텐은 니켈 약세 속 바닥 다지기 — 당분간 큰 추세보다 좁은 범위 등락이 보입니다.",
+    "source": "LME 구리·니켈 시세 / SMM·연합인포맥스·산업일보 2026-12-22 요약"
+  },
+  "scrap_news": [
+    {
+      "title": "LME 니켈 다시 1만 5,000달러 아래로… 재고 줄어도 횡보 전망",
+      "summary": "국제 니켈 값이 다시 톤당 1만 5,000달러 아래로 내려갔어요. 재고는 줄고 있지만 전 세계 공급 과잉이 이어져 당분간 낮은 가격에서 횡보할 전망이에요. 구리는 달러 약세와 광산 중단 소식에 장중 1만 2,180달러까지 올랐다가 상승분을 일부 돌려줬어요.",
+      "url": "https://news.metal.com/ko/newscontent/ZOFT3Q7YW26OIOM7T4EJCZUD5TOWSN2MKVPFZTY-smm-%EB%8B%88%EC%BC%88-%EC%A0%95%EC%98%A4-%EB%A6%AC%EB%B7%B0-%EC%9E%AC%EA%B3%A0-%EC%86%8C%EC%A7%84-%EA%B0%80%EC%86%8D%EC%97%90%EB%8F%84-%ED%9A%A1%EB%B3%B4-%ED%9D%90%EB%A6%84-%EC%9C%A0%EC%A7%80-lme-%EB%8B%88%EC%BC%88-%EB%8B%A4%EC%8B%9C-15000%EB%8B%AC%EB%9F%AC%EC%84%A0-%ED%95%98%ED%9A%8C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%EC%9D%80-%EC%95%88%EC%A0%95%EC%84%B8-%EC%9C%A0%EC%A7%80",
+      "source": "SMM",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "스테인리스, 니켈 도움 없이 바닥 찾고 반등… 당분간 좁은 범위 등락",
+      "summary": "중국 스테인리스 선물이 한 주 동안 1.7% 올라 바닥을 다지고 반등했어요. 다만 연말 비수기라 실수요는 약하고 니켈 값은 오히려 0.48% 내렸어요. 큰 상승보다는 좁은 범위 등락이 기본 전망이에요.",
+      "url": "https://news.metal.com/ko/newscontent/TDTIL3YIQFMGA6HOSUSWLC326RKWEFEX7OXRSAA-smm-%EB%B6%84%EC%84%9D-%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4-%EB%8B%88%EC%BC%88-%EB%8F%84%EC%9B%80-%EC%97%86%EC%9D%B4-%EB%B0%94%EB%8B%A5%EC%9D%84-%EC%B0%BE%EA%B3%A0-%EB%B0%98%EB%93%B1",
+      "source": "SMM",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "LME 구리, 숏커버·달러 약세에 3%대 반등",
+      "summary": "LME 구리가 숏커버와 달러 약세에 하루 만에 3.1% 반등해 톤당 1만 1,998달러에 마감했어요. 시티는 2027년 구리 전망을 톤당 1만 3,000달러로 제시했어요.",
+      "url": "http://relevent.news.einfomax.co.kr/content/ICH813394/tiger",
+      "source": "연합인포맥스",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "콩고 광산 45곳 수출 제한에 구리 반등… 니켈은 하락",
+      "summary": "콩고민주공화국이 광산 45곳의 수출을 일시 보류하면서 구리 공급 차질 우려가 커졌어요. LME 구리는 톤당 1만 1,613.50달러로 소폭 반등했고 니켈은 1만 4,915달러로 내렸어요.",
+      "url": "https://kidd.co.kr/news/248526",
+      "source": "산업일보",
+      "date": "2026-12-17"
+    }
+  ]
+}
