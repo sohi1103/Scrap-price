@@ -1,93 +1,93 @@
 {
-  "updated_at": "2026-12-22",
-  "generated_at": "2026-12-22T22:38:29+09:00",
+  "updated_at": "2026-12-23",
+  "generated_at": "2026-12-23T19:44:19+09:00",
   "scrap_ref_prices": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "source": "GOMUL Price(gomulprice.com) 국내 유통 공개 고시가",
     "items": [
       {
         "key": "copperA",
         "name": "구리 A동(꽈베기)",
         "price": 15200,
-        "prev": null
+        "prev": 15200
       },
       {
         "key": "copperB",
         "name": "구리 상동",
         "price": 14200,
-        "prev": null
+        "prev": 14200
       },
       {
         "key": "copperC",
         "name": "구리 파동",
         "price": 12700,
-        "prev": null
+        "prev": 12700
       },
       {
         "key": "brassA",
         "name": "신주 절봉",
         "price": 9100,
-        "prev": null
+        "prev": 9100
       },
       {
         "key": "brassB",
         "name": "신주 주물",
         "price": 8800,
-        "prev": null
+        "prev": 8800
       },
       {
         "key": "brassC",
         "name": "신주 노베1",
         "price": 9300,
-        "prev": null
+        "prev": 9300
       },
       {
         "key": "st304",
         "name": "스텐304(A)",
         "price": 1520,
-        "prev": null
+        "prev": 1520
       },
       {
         "key": "st316",
         "name": "스텐316(A)",
         "price": 3300,
-        "prev": null
+        "prev": 3300
       },
       {
         "key": "aluA",
         "name": "알루미늄 샤시(A)",
         "price": 2500,
-        "prev": null
+        "prev": 2500
       },
       {
         "key": "zinc",
         "name": "아연",
         "price": 2500,
-        "prev": null
+        "prev": 2500
       },
       {
         "key": "ironNew",
         "name": "고철 생철a",
         "price": 395,
-        "prev": null
+        "prev": 395
       },
       {
         "key": "ironHeavyA",
         "name": "고철 중량a",
         "price": 350,
-        "prev": null
+        "prev": 350
       },
       {
         "key": "ironHeavyB",
         "name": "고철 중량b",
         "price": 340,
-        "prev": null
+        "prev": 340
       },
       {
         "key": "ironLightA",
         "name": "고철 경량a",
         "price": 310,
-        "prev": null
+        "prev": 310
       }
     ]
   },
@@ -108,64 +108,80 @@
       "ironHeavyA": 350,
       "ironHeavyB": 340,
       "ironLightA": 310
+    },
+    {
+      "date": "2026-12-23",
+      "copperA": 15200,
+      "copperB": 14200,
+      "copperC": 12700,
+      "brassA": 9100,
+      "brassB": 8800,
+      "brassC": 9300,
+      "st304": 1520,
+      "st316": 3300,
+      "aluA": 2500,
+      "zinc": 2500,
+      "ironNew": 395,
+      "ironHeavyA": 350,
+      "ironHeavyB": 340,
+      "ironLightA": 310
     }
   ],
   "scrap_intl_prices": {
-    "time": "2026-12-22 21:29",
+    "time": "2026-12-23 19:44",
     "source": "LME·런던 현물 자동 수집",
     "note": "",
     "base": [
       {
         "name": "구리",
         "en": "Copper",
-        "bid": 11785.25,
-        "ask": 11786.35,
-        "change": -55.56
+        "bid": 11937.0,
+        "ask": 11939.0,
+        "change": -11.8
       },
       {
         "name": "니켈",
         "en": "Nickel",
-        "bid": 14814.18,
-        "ask": 14913.39,
-        "change": -79.15
+        "bid": 14955.0,
+        "ask": 14965.0,
+        "change": 59.4
       },
       {
         "name": "알루미늄",
         "en": "Aluminum",
-        "bid": 2930.16,
-        "ask": 2944.27,
-        "change": -9.92
+        "bid": 2659.0,
+        "ask": 2660.0,
+        "change": -23.0
       },
       {
         "name": "아연",
         "en": "Zinc",
-        "bid": 3541.73,
-        "ask": 3541.95,
-        "change": -7.5
+        "bid": 3599.5,
+        "ask": 3601.0,
+        "change": 36.3
       },
       {
         "name": "납",
         "en": "Lead",
-        "bid": 1854.31,
-        "ask": 1854.53,
-        "change": 1.98
+        "bid": 1876.0,
+        "ask": 1876.5,
+        "change": 4.1
       }
     ],
     "precious": [
       {
         "name": "금",
         "en": "Gold",
-        "bid": 3587.7,
-        "ask": 3589.7,
-        "change": -30.0
+        "bid": 3608.63,
+        "ask": 3608.83,
+        "change": 9.31
       },
       {
         "name": "은",
         "en": "Silver",
-        "bid": 40.95,
-        "ask": 41.2,
-        "change": -1.0,
-        "changeText": "-1.0"
+        "bid": 41.43,
+        "ask": 41.44,
+        "change": -0.12
       }
     ]
   },
@@ -174,12 +190,17 @@
       "date": "2026-12-22",
       "copper": 11785.8,
       "nickel": 14863.79
+    },
+    {
+      "date": "2026-12-23",
+      "copper": 11938.0,
+      "nickel": 14960.0
     }
   ],
   "scrap_fx": {
-    "rate": 1339.3,
-    "date": "2026-12-22",
-    "source": "서울 외환시장 15:30 기준가 (연합뉴스·이투데이)"
+    "rate": 1337.5,
+    "date": "2026-12-23",
+    "source": "open.er-api.com 실시간 환율 (USD→KRW)"
   },
   "scrap_outlook": {
     "date": "2026-12-22",
