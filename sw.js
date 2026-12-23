@@ -1,5 +1,5 @@
 /* 오늘의 단가표 PWA — 오프라인 캐시 + prices.json 네트워크 우선 */
-const CACHE = 'scrap-price-pwa-v2';
+const CACHE = 'scrap-price-pwa-v3';
 const CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 const FONT_HOST = 'cdn.jsdelivr.net';
 
