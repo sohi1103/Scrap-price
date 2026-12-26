@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26",
-  "generated_at": "2026-12-26T06:08:55+09:00",
+  "updated_at": "2026-12-27",
+  "generated_at": "2026-12-27T06:06:26+09:00",
   "scrap_ref_prices": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "source": "GOMUL Price(gomulprice.com) 국내 유통 공개 고시가",
     "items": [
       {
@@ -176,6 +176,23 @@
       "ironHeavyA": 340,
       "ironHeavyB": 330,
       "ironLightA": 300
+    },
+    {
+      "date": "2026-12-27",
+      "copperA": 15200,
+      "copperB": 14200,
+      "copperC": 12700,
+      "brassA": 9100,
+      "brassB": 8800,
+      "brassC": 9300,
+      "st304": 1520,
+      "st316": 3300,
+      "aluA": 2500,
+      "zinc": 2500,
+      "ironNew": 385,
+      "ironHeavyA": 340,
+      "ironHeavyB": 330,
+      "ironLightA": 300
     }
   ],
   "scrap_intl_prices": {
@@ -264,22 +281,29 @@
     "source": "서울 외환시장 15:30 기준가 (연합뉴스)"
   },
   "scrap_outlook": {
-    "date": "2026-12-26",
-    "text": "크리스마스 휴장으로 LME가 쉬면서 니켈은 톤당 1만 4,800~1만 4,900달러대 저점에서 방향을 기다리고 있고, 중국 상하이(SHFE) 니켈 약세와 공급 과잉 속에 스텐(304·316)도 연말 보합권이에요. 구리는 미·중 무역휴전 연장 기대를 안고 1만 2,000달러 안팎을 지키고 있으며, 국내 14품목 고시가는 어제와 같아요.",
-    "source": "LME·SHFE 니켈·구리 시세 / SMM·Yieh Corp·연합뉴스 2026-12-25 요약"
+    "date": "2026-12-27",
+    "text": "주말·연휴로 LME가 쉬는 가운데 니켈은 글로벌 공급 과잉(1~10월 10만 9천 톤) 부담과 거래소 재고 감소가 맞서 1만 4,800~1만 4,900달러대에서 횡보하고 있고, 스텐(304·316)도 중국 선물 약세 속 현물은 보합권이에요. 구리는 상하이(SHFE) 선물 반등 속에 1만 2,000달러 안팎을 지키고 있으며, 국내 14품목 고시가는 어제와 같아요.",
+    "source": "BigMint·SMM·Yieh Corp·연합인포맥스 2026-12-25~26 요약"
   },
   "scrap_news": [
     {
-      "title": "[SMM 주간 리뷰] SHFE 니켈 저점 하향 돌파, 쿼터 기대와 공급 과잉 줄다리기",
-      "summary": "성탄절 LME 휴장 속 상하이(SHFE) 니켈 선물이 주간 4% 넘게 내리며 11만 위안 아래로 내려갔어요. LME 재고는 25만 8천 톤대로 줄었지만 공급 과잉이 이어져 인도네시아 내년 쿼터 확정 여부가 관건이에요.",
-      "url": "https://news.metal.com/ko/newscontent/MCZH4OWEU5ROOQPH2OEROL6VKTBE3Q7VVZKFREQ-smm-%EC%A3%BC%EA%B0%84-%EB%A6%AC%EB%B7%B0-shfe-%EB%8B%88%EC%BC%88-%EC%A0%80%EC%A0%90-%ED%95%98%ED%96%A5-%EB%8F%8C%ED%8C%8C-%ED%9B%84-%EC%95%BD%EC%84%B8-%EB%A7%88%EA%B0%90-%EA%B5%AD%EB%82%B4%EC%99%B8-%EC%9E%AC%EA%B3%A0-%EC%86%8C%EC%A7%84-%EA%B0%80%EC%86%8D%ED%99%94-%EC%BF%BC%ED%84%B0-%EA%B8%B0%EB%8C%80%EC%99%80-%EC%8B%A4%EC%A0%9C-%EA%B3%B5%EA%B8%89-%EA%B3%BC%EC%9E%89-%EA%B0%84-%EC%A4%84%EB%8B%A4%EB%A6%AC%EA%B8%B0-%EC%A7%80%EC%86%8D",
-      "source": "SMM",
-      "date": "2026-12-25"
+      "title": "LME 니켈, 수요 부진·공급 과잉에 주간 소폭 하락",
+      "summary": "국제니켈연구그룹(INSG) 집계로 올해 1~10월 세계 니켈이 10만 9천 톤 공급 과잉을 기록하며 가격을 누르고 있어요. 거래소 재고 감소와 내년 인도네시아 광산 쿼터 축소 기대가 하단을 받치지만, 연말 수요가 약해 단기 변동성이 남았어요.",
+      "url": "https://www.bigmint.co/insights/detail/lme-nickel-prices-fall-slightly-w-o-w-as-weak-demand-offsets-supply-side-concerns-821816",
+      "source": "BigMint",
+      "date": "2026-12-26"
     },
     {
-      "title": "[SMM 니켈 정오 리뷰] LME 크리스마스 휴장, 진촨 프리미엄 3일 연속 상승",
-      "summary": "LME 휴장으로 해외 가격 신호가 멈춘 가운데 중국 현물 니켈은 저가 매수 위주로 거래됐어요. 연말·명절 전 비축 수요가 일부 유입됐지만 최종 수요 회복은 아직 약해 저점 횡보 전망이 많아요.",
-      "url": "https://news.metal.com/ko/newscontent/ADQWRRFO5JYVJ23GVBF2S275AWMEWTXON75YKSI-smm-%EB%8B%88%EC%BC%88-%EC%A0%95%EC%98%A4-%EB%A6%AC%EB%B7%B0-lme-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%9C%B4%EC%9E%A5-shfe-%EB%8B%88%EC%BC%88-%EB%AF%B8%EA%B2%B0%EC%A0%9C%EC%95%BD%EC%A0%95-%EC%A6%9D%EA%B0%80%ED%95%98%EB%A9%B0-%ED%95%98%EB%9D%BD-%EC%A7%80%EC%86%8D-%EC%A7%84%EC%B4%A8-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-3%EC%9D%BC-%EC%97%B0%EC%86%8D-%EC%83%81%EC%8A%B9",
+      "title": "[SMM 야간 시황] 중국 비철 대체로 약세 속 구리만 1.68% 반등",
+      "summary": "성탄절 LME 휴장 속 중국 상하이(SHFE) 시장에서 구리가 1.68% 오르며 반등을 이끌었지만, 니켈(-0.96%)과 알루미늄(-0.55%)은 내렸어요. 철강·스테인리스 선물도 0.44% 하락하며 연말 한산한 흐름을 보였어요.",
+      "url": "https://news.metal.com/newscontent/HAFVIUIBF6QTXHUISNS3NDCH6DS6A7DVZDRJYOA-dollar-ends-8-week-winning-streak-with-weekly-decline-domestic-metals-mostly-fall-shfe-copper-leads-gains-gold-and-silver-post-third-weekly-loss-overnight-market",
+      "source": "SMM",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "[SMM 스테인리스 주간 리뷰] 니켈 약세에 선물 1.56% 하락, 현물은 강보합",
+      "summary": "니켈 선물이 2.85% 내리면서 스테인리스 선물도 주간 1.56% 하락했지만, 연말 마감 분위기 속 현물 유통가는 버티며 316L 냉연·열연은 소폭 올랐어요. 300계 재고가 줄어든 점은 하단을 지지하지만 실수요 회복 전까진 좁은 박스권 전망이에요.",
+      "url": "https://news.metal.com/newscontent/BMO4KAYIVNWHLCHFL735EJ4V7PGR6IZSWTKQOCY-smm-analysis-nickel-dragged-stainless-down-five-sessions-straight-while-spot-quietly-held-firm",
       "source": "SMM",
       "date": "2026-12-25"
     },
@@ -291,18 +315,11 @@
       "date": "2026-12-25"
     },
     {
-      "title": "LME 구리·니켈, 미·중 무역휴전 연장 소식에 반발 (알루미늄 약세)",
-      "summary": "미·중 양국이 무역전쟁 휴전 기한을 2027년 7월 10일까지 연장하기로 하면서 24일 LME 구리 3개월물이 12,000달러 선을 다시 넘어섰어요. 반면 알루미늄은 연말 포지션 정리 속에 소폭 하락했어요.",
-      "url": "https://fu.minkabu.jp/news/741360",
-      "source": "MINKABU PRESS",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "[외환] 원/달러 환율 1,334.1원 보합 (15:30 기준가)",
-      "summary": "25일 서울 외환시장 오후 3시 30분 기준 원/달러 환율이 전 거래일(1,335.4원)보다 1.3원 내린 1,334.1원으로 마감했어요. 연휴 분위기 속에 큰 변동 없이 1,330원대 초중반에서 움직였어요.",
-      "url": "https://www.yna.co.kr/view/AKR20261225043000002",
-      "source": "연합뉴스",
-      "date": "2026-12-25"
+      "title": "[외환] 성탄절 연휴 거래 '절벽'…달러-원 1,340원 턱밑",
+      "summary": "성탄절 연휴로 주요 해외 시장이 휴장하면서 거래량이 크게 줄어든 가운데, 26일 오전 7시 기준 달러-원 환율은 전일 서울장 종가(1,334.1원)보다 5.3원 오른 1,339.4원에 거래됐어요. 연말까지는 얇은 거래 속 변동에 유의할 필요가 있어요.",
+      "url": "https://kbthink.com/news-list/view.html?newsId=20261226075924964",
+      "source": "KB의 생각 (연합인포맥스)",
+      "date": "2026-12-26"
     }
   ]
 }
