@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29",
-  "generated_at": "2026-12-29T06:06:32+09:00",
+  "updated_at": "2026-12-30",
+  "generated_at": "2026-12-30T06:04:40+09:00",
   "scrap_ref_prices": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "GOMUL Price(gomulprice.com) 국내 유통 공개 고시가",
     "items": [
       {
@@ -227,63 +227,80 @@
       "ironHeavyA": 340,
       "ironHeavyB": 330,
       "ironLightA": 300
+    },
+    {
+      "date": "2026-12-30",
+      "copperA": 15200,
+      "copperB": 14200,
+      "copperC": 12700,
+      "brassA": 9100,
+      "brassB": 8800,
+      "brassC": 9300,
+      "st304": 1520,
+      "st316": 3300,
+      "aluA": 2500,
+      "zinc": 2500,
+      "ironNew": 385,
+      "ironHeavyA": 340,
+      "ironHeavyB": 330,
+      "ironLightA": 300
     }
   ],
   "scrap_intl_prices": {
-    "time": "2026-12-29 06:06",
+    "time": "2026-12-30 06:04",
     "source": "LME·런던 현물 자동 수집",
     "note": "",
     "base": [
       {
         "name": "구리",
         "en": "Copper",
-        "bid": 12004.5,
-        "ask": 12034.5,
-        "change": -60.19
+        "bid": 11872.5,
+        "ask": 11877.5,
+        "change": -43.9
       },
       {
         "name": "니켈",
         "en": "Nickel",
-        "bid": 14880.0,
-        "ask": 14900.0,
-        "change": -102.5
+        "bid": 14625.0,
+        "ask": 14655.0,
+        "change": 5.0
       },
       {
         "name": "알루미늄",
         "en": "Aluminum",
-        "bid": 2583.0,
-        "ask": 2597.5,
-        "change": -21.04
+        "bid": 2550.0,
+        "ask": 2551.0,
+        "change": -1.7
       },
       {
         "name": "아연",
         "en": "Zinc",
-        "bid": 3644.0,
-        "ask": 3660.0,
-        "change": -12.84
+        "bid": 3627.5,
+        "ask": 3630.5,
+        "change": 1.45
       },
       {
         "name": "납",
         "en": "Lead",
-        "bid": 1886.5,
-        "ask": 1890.0,
-        "change": 0.1
+        "bid": 1889.5,
+        "ask": 1891.0,
+        "change": -1.76
       }
     ],
     "precious": [
       {
         "name": "금",
         "en": "Gold",
-        "bid": 3593.8,
-        "ask": 3594.0,
-        "change": -42.96
+        "bid": 3540.98,
+        "ask": 3541.18,
+        "change": -53.47
       },
       {
         "name": "은",
         "en": "Silver",
-        "bid": 41.85,
-        "ask": 41.87,
-        "change": -0.77
+        "bid": 41.15,
+        "ask": 41.16,
+        "change": -0.76
       }
     ]
   },
@@ -312,36 +329,48 @@
       "date": "2026-12-29",
       "copper": 12019.5,
       "nickel": 14890.0
+    },
+    {
+      "date": "2026-12-30",
+      "copper": 11875.0,
+      "nickel": 14640.0
     }
   ],
   "scrap_fx": {
-    "rate": 1335.8,
-    "date": "2026-12-28",
-    "source": "서울 외환시장 15:30 기준가 (연합뉴스)"
+    "rate": 1330.3,
+    "date": "2026-12-29",
+    "source": "서울 외환시장 15:30 기준가 (연합뉴스·머니투데이)"
   },
   "scrap_outlook": {
-    "date": "2026-12-29",
-    "text": "LME가 크리스마스·박싱데이 휴장을 마치고 오늘(29일) 재개장해요. 상하이 니켈은 저점 반등 뒤 10만 8,000~11만 3,000위안 박스권, 스텐(304·316)은 현물 보합권 흐름이고, 구리는 중국 내 낮은 재고가 하단을 받치며 좁은 등락이 이어질 전망이에요. 국내 14품목 고시가는 어제와 같습니다.",
-    "source": "SMM·연합뉴스 2026-12-28 요약"
+    "date": "2026-12-30",
+    "text": "LME가 연말 휴장을 마치고 거래를 재개했어요. 상하이 니켈은 저점을 다진 뒤 인도네시아 2027년 1차 광업쿼터(RKAB) 확정과 연말 재고 감소로 반등(10만 8,000~11만 3,000위안 박스권), 스텐(304·316)은 현물 보합권 흐름이에요. 원/달러 환율은 5.5원 내린 1,330.3원으로 마감했고, 국내 14품목 고시가는 어제와 같습니다.",
+    "source": "SMM·연합뉴스 2026-12-29 요약"
   },
   "scrap_news": [
     {
-      "title": "[SMM 니켈 모닝 미팅] 낮은 수준 박스권 다지기, 인니 쿼터·연말 재고 주목",
-      "summary": "LME 휴장 속에 상하이(SHFE) 니켈 선물은 강달러·고금리 부담과 공급 과잉 여건으로 낮은 수준에서 등락하고 있어요. 다만 금천(Jinchuan) 니켈 프리미엄이 사흘 연속 오르고 저가 매물이 소화되며 11만 1,000~11만 4,000위안 박스권이 예상돼요.",
-      "url": "https://news.metal.com/newscontent/I3GLLFPFG3JUMQ5LH2YWWAGAMWJAWIQZVTKOSLY-smm-nickel-morning-meeting-summary-nickel-prices-consolidate-under-pressure-at-low-levels-watch-indonesian-quotas-and-downstream-stocking",
+      "title": "[SMM 니켈 장중 리뷰] LME 재개장·인니 2027년 1차 RKAB 쿼터 확정 속 11만 2천 위안 회복",
+      "summary": "29일 상하이(SHFE) 니켈 선물은 1.08% 오른 11만 2,330위안을 기록했고 금천 니켈 프리미엄도 5거래일 연속 상승했어요. LME는 25·28일 휴장 후 29일 거래를 재개했고, 시장은 인도네시아 1차 RKAB 쿼터 축소 가능성을 주목하고 있어요.",
+      "url": "https://news.metal.com/newscontent/RHAB2XWCA4XHER4TQYHVAVG6TPPRZI2DGRCP3LY-smm-nickel-midday-review-shfe-nickel-opened-higher-and-strengthened-recovering-112000-lme-resumed-trading-and-indonesias-first-batch-of-rkab-quotas-were-approved",
       "source": "SMM",
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
-      "title": "[SMM 니켈 주간·장중 리뷰] LME 29일 재개장 대기, SHFE 저점 지지 후 보합",
-      "summary": "12월 28일 SHFE 니켈은 장중 10만 9,360위안까지 밀렸다가 매수세가 유입돼 보합권(11만 1,830위안)으로 되돌렸어요. LME는 25·28일 휴장을 마치고 오늘(29일) 거래가 재개돼 해외 시세 방향이 다시 열려요.",
-      "url": "https://news.metal.com/newscontent/PVY7N7SSPOD5S3Q3K7Q7WK3TYUVRN5QYYCKEHGQ-smm-nickel-midday-review-lme-closed-shfe-nickel-prices-opened-low-tested-the-bottom-then-pulled-back-to-nearly-flat-spot-premiums-rose",
+      "title": "[SMM 니켈 모닝 미팅] 저점 다진 니켈, 수급 부담에 반등 폭은 제한적",
+      "summary": "SHFE 니켈과 스테인리스(SS) 선물이 저점 매수세로 반등했지만 연말 마감과 공급 과잉 부담으로 박스권 등락이 이어지고 있어요. 무석(Wuxi) 304/2B 냉연 현물은 보합, 316L 현물은 소폭 강보합을 유지했어요.",
+      "url": "https://news.metal.com/newscontent/DVXUSKMXSQLIVDHT3DGNBXLF45ZOYK5IH63EBGY-smm-nickel-morning-meeting-summary-nickel-prices-bottomed-out-with-weak-supply-demand-limiting-rebound-room",
       "source": "SMM",
-      "date": "2026-12-28"
+      "date": "2026-12-29"
+    },
+    {
+      "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
+      "summary": "29일 서울 외환시장 원/달러 15시 30분 기준가는 전 거래일보다 5.5원 내린 1,330.3원으로 마감했어요. 월말 수출업체 달러 매도(네고) 물량이 유입되며 장중 1,328.7원까지 내려갔어요.",
+      "url": "https://www.yna.co.kr/view/AKR20261229140100002",
+      "source": "연합뉴스",
+      "date": "2026-12-29"
     },
     {
       "title": "[SMM 구리 현물] 연말 낮은 재고에 현물 프리미엄 강세 유지",
-      "summary": "상하이 구리 사회 재고가 지난 목요일보다 약 3,000톤 더 줄어 4만 8,900톤 수준으로 낮아지며 현물 프리미엄이 톤당 4,325위안까지 올라갔어요. 연말 수요는 둔화됐지만 수입 유입도 적어 수급이 빠듯하게 유지되고 있어요.",
+      "summary": "상하이 구리 사회 재고가 약 4만 8,900톤 수준으로 낮아지며 현물 프리미엄이 톤당 4,325위안까지 올라갔어요. 연말 수요는 둔화됐지만 수입 유입도 적어 수급이 빠듯하게 유지되고 있어요.",
       "url": "https://news.metal.com/newscontent/7ZRFPNEJOQUP6NDALGOEO2VF3ID7EJENH6MXFUY-backwardation-continued-to-widen-suppliers-actively-sold-but-spot-premiums-stayed-high-smm-shfe-copper-spot",
       "source": "SMM",
       "date": "2026-12-28"
@@ -352,13 +381,6 @@
       "url": "https://news.metal.com/newscontent/BMO4KAYIVNWHLCHFL735EJ4V7PGR6IZSWTKQOCY-smm-analysis-nickel-dragged-stainless-down-five-sessions-straight-while-spot-quietly-held-firm",
       "source": "SMM",
       "date": "2026-12-25"
-    },
-    {
-      "title": "원/달러 환율 1.7원 오른 1,335.8원 마감…장중 1,340원선 근접",
-      "summary": "28일 서울 외환시장 원/달러 15시 30분 기준가는 전 거래일보다 1.7원 오른 1,335.8원으로 마감했어요. 미중 반도체 갈등 우려와 연말 배당금 역송금 수요가 겹치며 장중 한때 1,339원까지 올랐어요.",
-      "url": "https://www.yna.co.kr/view/AKR20261228125600002",
-      "source": "연합뉴스",
-      "date": "2026-12-28"
     }
   ]
 }
